@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sibanga Kumar Sahu | Electronics & Communication Engineering Student</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Portfolio of Sibanga Kumar Sahu - Electronics and Communication Engineering student specializing in AI/ML, Python, IoT, and web development. Explore my projects and experience.">
+    <meta name="keywords" content="Sibanga Kumar Sahu, Electronics Engineering, AI/ML, Python Developer, IoT, Web Development, Portfolio">
+    <meta name="author" content="Sibanga Kumar Sahu">
+    
+    <!-- Open Graph Meta Tags for Social Media -->
+    <meta property="og:title" content="Sibanga Kumar Sahu | Portfolio">
+    <meta property="og:description" content="Electronics and Communication Engineering student passionate about AI/ML, Python, and IoT solutions.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourwebsite.com">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href=""profileImage": "https://github.com/sibanga/profile/blob/main/profile.jpg">
+    
+    <!-- Google Fonts - AI Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+    
+    <!-- Loading Spinner -->
+    <div id="loading-spinner" class="loading-spinner">
+        <div class="spinner"></div>
+        <p>Loading Portfolio...</p>
+    </div>
+
+    <!-- Error Message -->
+    <div id="error-message" class="error-message" style="display: none;">
+        <p>⚠️ Failed to load portfolio data. Please refresh the page.</p>
+    </div>
+
+    <nav>
+        <div class="nav-container">
+            <div id="logo" class="logo"></div>
+            <button id="mobile-menu-toggle" class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul id="nav-links" class="nav-links"></ul>
+        </div>
+    </nav>
+
+    <!-- Skip to main content for accessibility -->
+    <a href="#hero" class="skip-link">Skip to main content</a>
+
+    <header id="hero" class="section hero">
+        <div id="profile-image-container" class="profile-image-container"></div>
+        <h1 id="hero-name"></h1>
+        <h2 id="hero-title"></h2>
+        <p id="hero-location"></p>
+        <div id="hero-buttons" class="button-group"></div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About Me</h2>
+            <p id="about-summary"></p>
+            <h3 id="skills-title"></h3>
+            <div id="skills-list" class="skills-grid"></div>
+        </div>
+    </section>
+
+    <section id="experience" class="section bg-alt">
+        <div class="container">
+            <h2 id="experience-title"></h2>
+            <div id="experience-list" class="timeline"></div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 id="projects-title"></h2>
+            <div id="projects-list" class="grid-layout"></div>
+        </div>
+    </section>
+
+    <section id="education" class="section bg-alt">
+        <div class="container">
+            <h2 id="education-title"></h2>
+            <div id="education-list" class="timeline"></div>
+        </div>
+    </section>
+
+    <section id="achievements" class="section">
+        <div class="container">
+            <h2 id="achievements-title"></h2>
+            <div id="achievements-list" class="timeline"></div>
+        </div>
+    </section>
+
+    <section id="contact" class="section bg-alt">
+        <div class="container">
+            <h2 id="contact-title"></h2>
+            <div class="contact-info">
+                <p><strong>Email:</strong> <span id="contact-email"></span></p>
+                <p><strong>Phone:</strong> <span id="contact-phone"></span></p>
+                <p><strong>Location:</strong> <span id="contact-location"></span></p>
+            </div>
+            <div id="social-links" class="social-links"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p id="footer-text"></p>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+    
+    <!-- AI Particle Animation -->
+    <div class="particles" id="particles"></div>
+    
+    <!-- Wave Background -->
+    <canvas id="wave-bg"></canvas>
+
+
+</body>
+</html>

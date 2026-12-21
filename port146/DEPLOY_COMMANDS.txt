@@ -1,0 +1,122 @@
+═══════════════════════════════════════════════════════════════
+  FIX GITHUB PAGES 404 ERROR - COPY THESE COMMANDS
+═══════════════════════════════════════════════════════════════
+
+STEP 1: Open Command Prompt or PowerShell
+-----------------------------------------
+Right-click on Windows Start → "Terminal" or "Command Prompt"
+
+
+STEP 2: Navigate to Your Portfolio Folder
+-----------------------------------------
+cd C:\Users\SIBANGA\OneDrive\Desktop\portfoly\port146
+
+
+STEP 3: Initialize Git Repository
+-----------------------------------------
+git init
+
+
+STEP 4: Add All Files
+-----------------------------------------
+git add .
+
+
+STEP 5: Commit Files
+-----------------------------------------
+git commit -m "Deploy portfolio website"
+
+
+STEP 6: Create GitHub Repository
+-----------------------------------------
+1. Open browser: https://github.com/new
+2. Repository name: portfolio
+3. Make it PUBLIC (important!)
+4. DON'T check any boxes (no README, no .gitignore)
+5. Click "Create repository"
+
+
+STEP 7: Link Local Files to GitHub
+-----------------------------------------
+Replace YOUR-USERNAME with your actual GitHub username:
+
+git remote add origin https://github.com/YOUR-USERNAME/portfolio.git
+git branch -M main
+git push -u origin main
+
+
+STEP 8: Enable GitHub Pages
+-----------------------------------------
+1. Go to: https://github.com/YOUR-USERNAME/portfolio
+2. Click "Settings" tab (top right)
+3. Click "Pages" in left sidebar
+4. Under "Source":
+   → Branch: main
+   → Folder: / (root)
+5. Click "Save"
+
+
+STEP 9: Wait and Visit Your Site
+-----------------------------------------
+Wait 1-2 minutes, then visit:
+https://YOUR-USERNAME.github.io/portfolio/
+
+═══════════════════════════════════════════════════════════════
+  EASIER ALTERNATIVE - NETLIFY (NO GIT NEEDED!)
+═══════════════════════════════════════════════════════════════
+
+If Git/GitHub is confusing, use Netlify instead:
+
+1. Go to: https://app.netlify.com/drop
+2. Login/Signup (free)
+3. Drag the entire "port146" folder onto the page
+4. Done! Site is live in 5 seconds
+5. You get URL like: random-name-123.netlify.app
+
+You can customize the URL later in Netlify settings.
+
+═══════════════════════════════════════════════════════════════
+  WHY YOU GOT 404 ERROR
+═══════════════════════════════════════════════════════════════
+
+GitHub Pages expects your files in this structure:
+
+CORRECT ✅:
+your-repo/
+├── index.html
+├── style.css
+├── script.js
+└── data.json
+
+WRONG ❌:
+your-repo/
+└── port146/
+    ├── index.html
+    ├── style.css
+    ├── script.js
+    └── data.json
+
+Your files ARE correct! The issue is just the deployment process.
+
+═══════════════════════════════════════════════════════════════
+  TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════
+
+Error: "git: command not found"
+→ Install Git: https://git-scm.com/download/win
+
+Error: "permission denied"
+→ Run Command Prompt as Administrator
+
+Error: "failed to push"
+→ Check you created the GitHub repository first
+→ Check your GitHub username/password
+
+Still getting 404?
+→ Wait 2-3 minutes after enabling Pages
+→ Check Settings → Pages shows green checkmark
+→ Try Netlify instead (easier!)
+
+═══════════════════════════════════════════════════════════════
+
+Your files are 100% correct. This is just a deployment configuration issue!

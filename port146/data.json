@@ -1,0 +1,168 @@
+{
+  "settings": {
+    "name": "Sibanga Kumar Sahu",
+    "title": "Electronics and Communication Engineering Student",
+    "location": "Odisha, India",
+    "summary": "Electronics and Communication Engineering student with a strong foundation in AI/ML, Python, web development, IoT, and prompt engineering. Passionate about leveraging artificial intelligence to build smarter, more efficient solutions to real-world problems. Actively exploring cybersecurity and cloud computing to broaden my technical horizon. I approach every challenge with an analytical and Al-driven mindset, focusing on innovation over conventional methods. Committed to continuous learning and building impactful, future-ready technology.",
+    "profileImage": "profile.jpg"
+  },
+  "sections": {
+    "hero": {
+      "enabled": true,
+      "ctaButtons": [
+        {
+          "text": "Get In Touch",
+          "url": "mailto:sibanga146@gmail.com"
+        },
+        {
+          "text": "View Resume",
+          "url": "https://drive.google.com/file/d/1OfXYQHMVqMu0VPSKD-WL__ThHl08UWRC/view?usp=sharing"
+        }
+      ]
+    },
+    "about": {
+      "enabled": true,
+      "skills": {
+        "enabled": true,
+        "title": "Technical Skills & Interests",
+        "items": [
+          "Python",
+          "C/C++",
+          "HTML",
+          "CSS",
+          "MATLAB",
+          "Arduino IDE",
+          "GitHub",
+          "Stable Diffusion",
+          "Figma",
+          "Notion",
+          "WordPress",
+          "Tinkercad",
+          "Problem Solving",
+          "Chess",
+          "Reading"
+        ]
+      }
+    },
+    "experience": {
+      "enabled": true,
+      "title": "Work Experience",
+      "items": [
+        {
+          "company": "EduSkills Foundation (AICTE Virtual Internship)",
+          "position": "Python Full Stack Developer Intern",
+          "period": "Dec 2025",
+          "description": "Completed a 10-week AICTE EduSkills internship focused on Python Full Stack Development. Strengthened technical foundation in web development lifecycle including front-end, back-end, and database integration. Gained hands-on experience with modern frameworks and tools, enhancing problem-solving and coding efficiency. Earned official AICTE EduSkills certification for successful completion."
+        },
+        {
+          "company": "IREL (India) Limited, OSCOM Unit",
+          "position": "Summer Intern",
+          "period": "June-July 2025",
+          "description": "Worked on practical applications of Electronics and Telecommunication concepts in a corporate environment. Assisted in technical documentation, project workflows, and exposure to industrial standards. Collaborated with senior engineers to understand real-world implementation of communication systems. Developed professional skills in teamwork, reporting, and adapting to organizational processes."
+        }
+      ]
+    },
+    "projects": {
+      "enabled": true,
+      "title": "Featured Projects",
+      "items": [
+        {
+          "title": "Arduino Robotics Projects (CTTC Bhubaneswar)",
+          "description": "Developed an Arduino-controlled RC car with motor driver integration and IR sensor navigation. Built a firefighting robot equipped with flame sensors and Arduino logic to detect and extinguish fire. Executed both projects under the guidance of CTTC Bhubaneswar, gaining practical exposure to industrial standards and robotics applications.",
+          "tags": [
+            "Arduino",
+            "Robotics",
+            "Sensors"
+          ],
+          "repoUrl": "https://github.com/sibanga"
+        }
+      ]
+    },
+    "education": {
+      "enabled": true,
+      "title": "Education",
+      "items": [
+        {
+          "institution": "Indira Gandhi Institute of Technology, Sarang",
+          "degree": "Bachelor of Technology in Electronics and Telecommunication Engineering (CGPA: 8.02)",
+          "period": "2023 - Present"
+        },
+        {
+          "institution": "Science H S School, Hinjilicut",
+          "degree": "High Schooling (Class 12th) - Marks: 75.33%",
+          "period": "2020 - 2022"
+        },
+        {
+          "institution": "Saraswati Sisu Vidya Mandir, Hinjilicut",
+          "degree": "Secondary Schooling (Class 10) - Marks: 74.83%",
+          "period": "2020"
+        }
+      ]
+    },
+    "achievements": {
+      "enabled": true,
+      "title": "Achievements & Certifications",
+      "items": [
+        {
+          "title": "AICTE EduSkills Certification",
+          "description": "Earned official AICTE EduSkills certification for successful completion of Python Full Stack Development internship."
+        }
+      ]
+    },
+    "contact": {
+      "enabled": true,
+      "title": "Contact",
+      "email": "sibanga146@gmail.com",
+      "phone": "+91-9114572312",
+      "location": "Odisha, India"
+    },
+    "social": {
+      "enabled": true,
+      "items": [
+        {
+          "platform": "linkedin",
+          "url": "https://linkedin.com/in/sibanga",
+          "icon": "linkedin"
+        },
+        {
+          "platform": "github",
+          "url": "https://github.com/sibanga",
+          "icon": "github"
+        }
+      ]
+    }
+  },
+  "navigation": {
+    "enabled": true,
+    "items": [
+      {
+        "name": "Home",
+        "url": "#hero"
+      },
+      {
+        "name": "About",
+        "url": "#about"
+      },
+      {
+        "name": "Experience",
+        "url": "#experience"
+      },
+      {
+        "name": "Projects",
+        "url": "#projects"
+      },
+      {
+        "name": "Education",
+        "url": "#education"
+      },
+      {
+        "name": "Contact",
+        "url": "#contact"
+      }
+    ]
+  },
+  "footer": {
+    "enabled": true,
+    "copyright": "© 2026 Sibanga Kumar Sahu. All rights reserved."
+  }
+}
